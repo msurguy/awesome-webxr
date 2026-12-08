@@ -105,5 +105,6 @@ Feel free to submit PRs with more links!
 - https://usdzshare.com
 - http://threedscans.com/
 - https://www.si.edu/openaccess
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) - Thousands of free CC0 1.0 GLB 3D models across 38 categories, no login required
 
 

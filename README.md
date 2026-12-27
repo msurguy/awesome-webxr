@@ -103,6 +103,7 @@ Feel free to submit PRs with more links!
 ## Free 3D Models
 
 - https://usdzshare.com
+- https://horrd.com/models/small-glb/
 - http://threedscans.com/
 - https://www.si.edu/openaccess
 
